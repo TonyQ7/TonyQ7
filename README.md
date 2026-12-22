@@ -1,6 +1,6 @@
 **Tony Qiu** · Founder & CEO of **Aurem**
 
-# the authority and insurance infrastructure for the agentic enterprise.
+# The authority and insurance infrastructure for the agentic enterprise.
 
 I lead product and engineering at Aurem. We’re backed by SSE Ventures and supported by KTH Innovation and SSE Business Lab.
 
